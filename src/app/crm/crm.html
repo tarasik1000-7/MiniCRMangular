@@ -1,3 +1,8 @@
+<header class="crm-navbar">
+  <strong>Mini CRM</strong>
+  <div class="user-section"><span>{{ userEmail }}</span><button type="button" class="logout-button" (click)="logout()">Sign Out</button></div>
+</header>
+@if (logoutError()) { <p class="logout-error" role="alert">{{ logoutError() }}</p> }
 
 <div class="container">
 
